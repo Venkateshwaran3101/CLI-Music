@@ -1,0 +1,4 @@
+# Ignore nothing critical here, but keep future safe
+__pycache__/
+*.pyc
+venv/
