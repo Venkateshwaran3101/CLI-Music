@@ -1,30 +1,139 @@
-\# 🎧 CLI Music Player
+# 🎧 CLI Music Player
 
+A lightweight terminal-based music player for Windows that lets you browse and play your local songs directly from the command line.
 
+---
 
-A simple terminal-based music player for Windows.
+## 👨‍💻 Author
 
+**Venkat Sasiya**
 
+---
 
-\## ✨ Features
+## 🚀 Why this project?
 
-\- Terminal UI
+This project was built to explore how far a **Command Line Interface (CLI)** can go beyond simple commands.
 
-\- Playlist navigation
+Instead of using traditional GUI-based music players, the goal was to:
 
-\- Keyboard controls
+* Create a **minimal, distraction-free music experience**
+* Learn how **terminal UIs** work in real-world applications
+* Build a tool that feels fast, responsive, and keyboard-driven
+* Package a Python project into a **standalone executable (.exe)** for easy distribution
 
-\- No Python required (runs as .exe)
+This is not just a music player — it’s a demonstration of how powerful the terminal can be.
 
+---
 
+## ✨ Features
 
-\## 📦 Installation
+* 🎵 Play local `.mp3` files
+* 📂 Automatic playlist detection
+* 🎧 Clean terminal UI
+* ⌨️ Fully keyboard-controlled
+* 🔊 Volume control
+* ⏩ Seek forward / backward
+* ⚡ No Python installation required (runs as `.exe`)
 
+---
 
+## 📦 Installation
 
-1\. Download the repo or release
+### Method 1 — Quick Install
 
-2\. Run:
+```bash
+git clone https://github.com/Venkateshwaran3101/CLI-Music.git
+cd CLI-Music
+install.bat
+```
 
+Restart your terminal, then run:
 
+```bash
+music
+```
 
+---
+
+## 🧪 How it works
+
+* The installer copies `music.exe` to:
+
+  ```
+  %LOCALAPPDATA%\music-cli
+  ```
+
+* Then it adds that directory to your system **PATH**
+
+* This allows you to run:
+
+  ```bash
+  music
+  ```
+
+  from anywhere in the terminal
+
+---
+
+## 🎮 Controls
+
+| Key      | Action            |
+| -------- | ----------------- |
+| ↑ / ↓    | Navigate playlist |
+| Enter    | Play song         |
+| ← / →    | Seek              |
+| Space    | Pause / Resume    |
+| Ctrl + ↑ | Volume Up         |
+| Ctrl + ↓ | Volume Down       |
+
+---
+
+## 📂 Playlist Behavior
+
+* The player scans the **current directory**
+* Displays all `.mp3` files
+* Lets you select and play instantly
+
+---
+
+## ⚠️ Requirements
+
+* Windows OS
+* Terminal (CMD / PowerShell)
+* `.mp3` files in your working directory
+
+---
+
+## 🛠️ Tech Stack
+
+* Python 3.11
+* CLI-based UI design
+* Packaged as `.exe` for distribution
+
+---
+
+## 📌 Future Improvements
+
+* 🎶 Support more audio formats
+* 📁 Custom music directory support
+* 🔁 Repeat / Shuffle modes
+* 🌍 Cross-platform support (Linux / macOS)
+* 📦 Proper installer (.msi)
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork the project and improve it. Suggestions and ideas are always welcome.
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a star ⭐ on GitHub!
+
+---
+
+## 📜 License
+
+This project is open-source and available under the MIT License.
