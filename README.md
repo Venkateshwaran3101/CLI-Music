@@ -1,5 +1,7 @@
 # 🎧 CLI Music Player
 
+![CLI Music Player](https://github.com/user-attachments/assets/b67629d2-2df6-4f25-95ac-bceb28778473)
+
 A lightweight terminal-based music player for Windows that lets you browse and play your local songs directly from the command line.
 
 ---
